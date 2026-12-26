@@ -57,3 +57,7 @@ the same source with PyInstaller).
 - Symlinks cannot exist on NTFS, so a Linux Wine prefix archived on the HDD
   is not runnable there; move it back to the Linux SSD first.
 - Self-test: `python3 gamesync.py --selftest` (or `GameSync.exe --selftest`).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
